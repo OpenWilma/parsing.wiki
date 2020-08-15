@@ -1,5 +1,4 @@
-Wilma supports many identities per username.
-If account type is "passwd", it indicates that.
+If account type is "passwd", then Wilma supports many identities per username. See below on how to check the current user's account type.
 
 Without proper handling, Wilma is unable to function. 
 Every "role" has its "slug", or prefix. In example: /!027454
