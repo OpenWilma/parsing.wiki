@@ -5,6 +5,15 @@ Without proper handling, Wilma is unable to function.
 Every "role" has its "slug", or prefix. In example: /!027454
 `02` is the account type, and `7454` is the ID of that role.
 
+Wilma user types:
+* 1 = Teacher
+* 2 = Student
+* 3 = Staff
+* 4 = Parent
+* 5 = Workplace Instructor
+* 6 = Management
+* 7 = Wilma-account
+
 By making a GET request to `https://<wilmaserver>/overview`, you'll get `Role` in that JSON response.
 ````
 {
