@@ -2,7 +2,7 @@ If account type is "passwd", then Wilma supports many identities per username. S
 
 Without proper handling, Wilma is unable to function. 
 
-Every "role" has its "slug", or prefix. In example: /!027454
+Every identity has its "slug", or prefix. In example: /!027454
 `02` is the account type, and `7454` is the ID of that role.
 
 Wilma user types:
@@ -14,6 +14,8 @@ Wilma user types:
 * 6 = Management
 * 7 = Wilma-account
 
+## Checking user's role
+
 By making a GET request to `https://<wilmaserver>/overview`, you'll get `Role` in that JSON response.
 ````
 {
@@ -23,9 +25,11 @@ By making a GET request to `https://<wilmaserver>/overview`, you'll get `Role` i
     "Groups": []
 }
 ````
-`Role` says "passwd", and "passwd" means roles.
+`Role` says "passwd", and "passwd" means roles. 
 
-overview doesn't tell you the roles, you'll have to parse them from `https://<wilmaserver>/`:
+## Listing identities under "passwd" account role
+`/overview` doesn't list the identities, you'll have to parse them from `https://<wilmaserver>/`:
+
 ````
 <div class="row">
 	<input type="hidden" id="role-selection">
@@ -66,6 +70,6 @@ overview doesn't tell you the roles, you'll have to parse them from `https://<wi
 </div>
 ````
 
-There's this element: `<input type="hidden" id="role-selection">`. You can use its ID to find it. If it exists, roles can be found by getting its parent. And looking for <a> elements in the parent.
+There's this element: `<input type="hidden" id="role-selection">`. You can use its ID to find it. If it exists, identities can be found by getting its parent. And looking for <a> elements in the parent.
 
-After role selection, append the slug or the link to the Wilma server URL, i.e. `https://<wilmaserver>/!024291/`
+After identity selection, append the slug or the link to the Wilma server URL, i.e. `https://<wilmaserver>/!024291/`
