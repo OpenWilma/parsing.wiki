@@ -17,7 +17,7 @@ First, do a GET request to `https://<wilmaserver>/index_json` to get `SessionId`
 ## Step 2. Submit Login
 Secondly, do a POST request to `https://<wilmaserver>/index_json`. This will log you into Wilma and give you a session cookie.
 
-POST body:
+POST body (formdata):
 * `Login`: Username
 * `Password`: Password
 * `SESSIONID`: SessionId you got earlier
