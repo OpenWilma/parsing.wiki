@@ -1,5 +1,3 @@
-*STILL INCOMPLETE*
-
 
 # Table of contents
 * Introduction
@@ -370,5 +368,24 @@ Here's an example schedule "reservation", but we call it as a day:
          ]
       }
 ````
-* `ReservationID` is an ID from Wilma's backend, that's the "reservation", TL;DR: When teacher adds new lesson to the schedule 
+* `ReservationID` is an ID from Wilma's backend, that's the "reservation", TL;DR: When teacher adds new lesson to the schedule
+* `ScheduleID` - Every user has its own schedule, and this is the ID for that
+* `Day`, now this is what I meant by saying, this is an complete mess. Visma's schedule works like this: You have objects called "reservations" (we call it as days), which have a day number in it, so if we start the schedule by setting the date to i.e. 19.09.2020 monday,the day 1 = monday, day 2 = tuesday, etc. So You can have for example 4 reservations for Day 1, which is 4 lessons on monday. This is complex and it should not be this way. (Learn more in the Tips section)
+* `Start` Time when the lesson starts in format `HH:mm`
+* `End` Time when the lesson ends in format `HH:mm`
+* `Color` Hexadecimal color for the lesson (in my opinion it looks ugly so I don't use them)
+* `X1`, `Y1`, `X2`, `Y2` are positions in X and Y axis for Visma's own UI.
+* `Class` Class name
+* `AllowEdit`, boolean which indicates should this Wilma user be able to remove anything from his schedule (even if you could, it requires API to do that. We don't have access to any Wilma account that has this enabled, so we are unable to do it the other way)
+* `AllowAddMoveRemove`, basically same as `AllowEdit`, but for adding, moving and removing
+* `Groups`, array of Wilma Courses, or groups (yes Visma has a hard time naming their functions themselves). **One note**: Groups' details change depending on Wilma's internal server settings
 
+## Some tips
+
+While working on Visma's JSON api, one unfortunately bad thing has come to our attention, the level of detail in example: Groups, Exams and others change and vary on some unknown parameters (on the Wilma side, nothing to do with us). 
+When you are writing parsers for Wilma's JSON API or any JSON from Wilma, **PLEASE** check that these details exist, don't skip that. That could cause crashes and bugs (telling from own experience). A good example would be in Exams. There should be (told by Visma) an course object on every exam (seems logical right?), except sometimes and depending on Wilma server it's just missing. So **ALWAYS** check for that object's or array's presence before doing something with it.
+
+And about this schedule:
+Wilma's schedule is as far the most messiest thing ever. So when writing parsers, do it the right way after parsing, in example, list of objects which has its Date timestamp (i.e. Monday), and a list that has all lessons for Monday. That's more logical than Visma's approach with its Day integer.
+
+**Thank you!**
