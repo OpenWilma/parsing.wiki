@@ -35,6 +35,6 @@ Here's a list what each value means (list is still incomplete, as we haven't dis
 * `guardian`: Parent of the student
 * `instructor`: Workplace instructor
 * `management`: Management
-* `passwd`: Wilma Account (this type means that account has to choose a role before continuing)
+* `passwd`: Wilma Account (this type means that account has to choose a role before continuing, for example if the account's type is guardian with multiple students "owned" by it)
 
 There you have it, ID, Type, school and user name.
