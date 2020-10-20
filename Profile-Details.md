@@ -5,7 +5,7 @@ In order to get user's
 * school
 * does this user have role support
 
-We need to parse HTML code from https://<wilmaurl>/
+We need to parse HTML code from `https://<wilmaurl>/`
 
 ## Parsing:
 ### Name and school
