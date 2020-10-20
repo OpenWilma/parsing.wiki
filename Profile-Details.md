@@ -21,7 +21,7 @@ School name is retrievable similarly, just search for an element with class name
 ### ID and user type:
 To get those details, we need to find an input field with a name `formkey`. (formkey is like visma's CSRF token but only changes when you log in and log out. formkey is used in POST requests.)
 
-Formkey has this kind of structure: `usertype:userid:uselessstuff`
+Formkey has this kind of structure: `usertype:userid:sessiontoken/key`
 
 In order to extract user type and ID, we need to do a split with an delimiter `:`.
 First entry is the type, second is the ID.
