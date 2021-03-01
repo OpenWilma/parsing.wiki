@@ -4,3 +4,4 @@
 * [User Profile](https://github.com/OpenWilma/parsing/wiki/Profile-Details)
 * [Handling Roles](https://github.com/OpenWilma/parsing/wiki/Handling-roles)
 * [Schedule](https://github.com/OpenWilma/parsing/wiki/Schedule)
+* [Recipients](https://github.com/OpenWilma/parsing/wiki/Recipients)
