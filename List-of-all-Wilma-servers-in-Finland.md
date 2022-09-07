@@ -1,4 +1,4 @@
-Here's a list of all Wilma servers in Finland: `https://www.starsoft.fi/wilmat/wilmat.json`
+Here's a list of all Wilma servers in Finland: `https://wilmahub.service.inschool.fi/wilmat`
 
 Response:
 ````
