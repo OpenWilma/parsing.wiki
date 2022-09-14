@@ -448,8 +448,8 @@ Here we get details about students in the group
 
 Great, we have now loaded all possible recipients (as far as I know can be fetched), what's next?
 
-## Compiling "recipient tags" to include them in a message
-In order to tell Wilma that this message has i.e. guardian as an recipient, we submit recipient tags which contain user type and their ID.
+## Creating recipient tags to include them in a message
+In order to tell Wilma that this message has ie. guardian as a recipient, we submit recipient tags which contain user type and their ID.
 
 Tag for:
 
