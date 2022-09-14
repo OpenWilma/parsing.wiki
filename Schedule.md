@@ -9,7 +9,7 @@
 Schedule could be obtained in JSON format by requesting (GET) from: 
 `https://<wilmabaseurl><role_id_if_necessary>/schedule/export/<your_user_type>/<your_user_id>/`
 
-User type can be obtained by adding letter `s` to user type (excluding passwd).
+User type consists of basic user type, and adding letter `s` to user type (excluding passwd).
 
 **One exception!**
 If role is `guardians`, it should be replaced with `students` instead.
