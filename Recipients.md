@@ -5,7 +5,7 @@ In order to send a message in Wilma, you should get recipients via this URL:
 
 Recipients may vary from this example! There's some stuff not uncovered yet, unfortunately.
 
-This documentation has all what I know about the recipients request.
+This documentation has all what we know about the recipients request.
 
 Be prepared for missing JSON arrays/objects
 
