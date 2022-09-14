@@ -14,7 +14,7 @@ User type could be one of following ones (as far we have discovered:
 * students [x] confirmed, working
 * personnels [ ] not confirmed
 * staffs [ ] not confirmed
-* parents [ ] not confirmed
+* guardians [ ] not confirmed
 
 
 ## Response
