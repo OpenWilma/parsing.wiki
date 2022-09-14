@@ -1,6 +1,9 @@
 In order to send a message in Wilma, you should get recipients via this URL:
 `https://<your_wilma_server>/messages/recipients/?format=json`
 
+
+WIP: *Search function has been discovered!*
+
 ***
 
 Recipients may vary from this example! There's some stuff not uncovered yet, unfortunately.
