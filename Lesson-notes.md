@@ -68,3 +68,40 @@ By dividing 4.22 with 5.63, we end up with float percentage of 1 hour.
 Time would be 09:00-09:45, because lesson note started at the beginning of the hour slot.
 
 If lesson note doesn't begin by exact hour, you'll need to subtract the empty space to get correct starting time.
+
+
+### Lesson note type and label
+
+Each lesson note HTML element has a class with type ID (example: `at-tp25`).
+
+Usually under the lesson note table is visible explanations of all lesson notes.
+
+Example structure of explanation element:
+
+```html
+<tr>
+   <td class="at-tp25 text-center">01</td>
+   <td>Poissaolo (Selvitä)</td>
+</tr>
+```
+
+By finding a `td` element with class `at-tp25 text-center`, you can find out its code name and full name, which is inside a common parent element.
+
+
+### Getting color
+
+HTML response of lesson notes page contains CSS rules for coloring.
+
+Example CSS rule for lesson note with ID `at-tp25`:
+
+```css
+TR TD.at-tp25,
+.legend .at-tp25 {
+    background-color: #ff8080 !important;
+    color: #000000 !important;
+    text-align: center !important;
+    border: 2px solid white;
+}
+```
+
+Property `background-color` stores the element color, and `color` is contrast-corrected text color.
