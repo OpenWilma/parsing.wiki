@@ -10,4 +10,4 @@ Welcome to the parsing wiki!
 - [x] Lesson notes
 - [x] Exams
 - [x] Announcements
-- [ ] Courses
+- [x] Courses
