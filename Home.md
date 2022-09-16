@@ -4,10 +4,11 @@ Welcome to the parsing wiki!
 
 - [x] Schedule
 - [ ] Messages
-  - [ ] Recipients
+  - [x] Recipients
   - [ ] Sending
   - [ ] Read messages
-- [x] Lesson notes
+- [ ] Lesson notes
+  - [x] Get lesson notes
   - [ ] Clearance
   - [ ] Report absence
 - [ ] Exams
