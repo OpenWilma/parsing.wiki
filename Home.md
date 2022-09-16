@@ -11,6 +11,6 @@ Welcome to the parsing wiki!
   - [x] Get lesson notes
   - [ ] Clearance
   - [ ] Report absence
-- [ ] Exams
+- [x] Exams
 - [ ] Announcements
 - [ ] Courses
