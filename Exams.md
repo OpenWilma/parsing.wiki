@@ -13,6 +13,7 @@ Body data:
 
 - `date`: Date of month in format `dd.MM.yyyy`
 - `getfullmonth`: `true`
+- `format`: `json`
 - `formkey`: Form Key of selected user
 
 Response:
