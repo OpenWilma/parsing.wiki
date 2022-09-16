@@ -70,7 +70,8 @@ _?printable cuts off any unnecessary parts of Wilma interface. This is used to s
 
 
 Each exam is taking up its own `table` element with classes `table table-grey`. 
-_Example CSS selector: "table.table.table-grey" _
+
+_Example CSS selector: "table.table.table-grey"_
 
 Example exam table content:
 ```html
@@ -144,3 +145,7 @@ Table row content:
 - Fourth: Extra information about exam (empty by default) 
 - Fifth: Grade (empty if no grades assigned)
 - Sixth: Verbal grade (empty by default) 
+
+**NOTICE!**
+When parsing information about course name, code and exam subject, check string's split result (split with " : ") before finalizing data.
+Three separate strings should be present with subject, and only two without.
