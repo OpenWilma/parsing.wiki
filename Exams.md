@@ -1,6 +1,7 @@
-## WIP!
-
 Exams can be retrieved using two methods.
+
+- JSON (limited data)
+- HTML (full data)
 
 # JSON (limited data)
 
@@ -57,7 +58,11 @@ Example Exam object:
 
 Upcoming exams URL: `/exams/calendar`
 
-Past exams URL: `/exams/calendar/past`
+Past exams URL: `/exams/calendar/past?printable`
+
+Past exams with custom starting and ending date: `/exams/calendar/past?printable&range=-3&first=25.09.2019&last=25.09.2022`
+
+_?printable cuts off any unnecessary parts of Wilma interface. This is used to save data and improve performance._
 
 ---
 
@@ -108,3 +113,34 @@ First table row:
 **NOTICE!**
 When parsing information about course name, code and exam subject, check string's split result (split with " : ") before finalizing data.
 Three separate strings should be present with subject, and only two without.
+
+
+### Parsing data for past exams
+
+Exam table should be identified by its HTML element ID: `examtable`.
+
+
+Table row content:
+
+```html
+<tr>
+    <td data-sortvalue="44006">ke 24.6.2020</td>
+    <td><a href="/!024291/profiles/teachers/213" class="profile-link" title="Anssi Ahvena Tuen testiope">AHV</a>, <a href="/!024291/profiles/teachers/118" class="profile-link" title="Heikki Hypoteesi">HYP</a></td>
+    <td class="col-lg-3 col-md-3">
+        test : FY FY3 : Fysiikka 9k
+    </td>
+    <td></td>
+    <td class="text-center" data-sortvalue="1000">
+        10
+    </td>
+    <td>Hyvin tehty :-)</td>
+</tr>
+```
+
+
+- First cell: date
+- Second cell: Teachers (hyperlink with class `profile-link`, URL contains profile's ID appended at the end, and Code Name is in the element. Profile type is defined in url: `/profiles/<type>/<id>`. Full name is contained in attribute `title`)
+- Third cell: information about Course name, Course code and exam subject (optional)
+- Fourth: Extra information about exam (empty by default) 
+- Fifth: Grade (empty if no grades assigned)
+- Sixth: Verbal grade (empty by default) 
