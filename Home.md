@@ -7,10 +7,7 @@ Welcome to the parsing wiki!
   - [x] Recipients
   - [ ] Sending
   - [ ] Read messages
-- [ ] Lesson notes
-  - [x] Get lesson notes
-  - [ ] Clearance
-  - [ ] Report absence
+- [x] Lesson notes
 - [x] Exams
 - [ ] Announcements
 - [ ] Courses
