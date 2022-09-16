@@ -9,5 +9,5 @@ Welcome to the parsing wiki!
   - [ ] Read messages
 - [x] Lesson notes
 - [x] Exams
-- [ ] Announcements
+- [x] Announcements
 - [ ] Courses
