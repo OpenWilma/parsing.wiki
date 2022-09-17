@@ -26,7 +26,7 @@ In order to get user's
 * type
 * id
 * school
-* does this user have role support
+* formkey
 
 We need to get a JSON response from `https://<wilmaurl>/api/v1/accounts/me/roles`
 
