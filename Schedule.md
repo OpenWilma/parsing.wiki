@@ -7,7 +7,7 @@
 
 ## Introduction
 Schedule could be obtained in JSON format by requesting (GET) from:
-`/schedule/export/<your_user_type>/<your_user_id>/` and optional `?date=12.01.2022` date query parameter
+`/schedule/export/<your_user_type>/<your_user_id>/` and optional `date=12.01.2022` date query parameter
 
 User type consists of basic user type, and adding letter `s` to user type (excluding passwd).
 
