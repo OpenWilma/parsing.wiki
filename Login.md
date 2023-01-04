@@ -15,16 +15,16 @@ First, do a GET request to `https://<wilmaserver>/index_json` to get `SessionId`
 ````
 
 ## Step 2. Submit Login
-Secondly, do a POST request to `https://<wilmaserver>/index_json`. This will log you into Wilma and give you a session cookie.
+Secondly, do a POST request to `https://<wilmaserver>/login`. This will log you into Wilma and give you a session cookie.
 
 POST body (formdata):
 * `Login`: Username
 * `Password`: Password
 * `SESSIONID`: SessionId you got earlier
-* `CompleteJson`: This key will force Wilma to give everything which is available in JSON format
-* `format`: Format for i.e. errors
+* `CompleteJson`: This key forces Wilma to give every request available in JSON format as JSON instead of HTML
+* `format`: Format for error response and misc.
 
-Note that there aren't any results, so you'll have to follow redirects.
+Note that there isn't a JSON response, so you cannot follow redirects.
 You have to tell your HTTP client to disable following redirects.
 
 If login fails (invalid password or username), you'll be redirected to:
@@ -32,7 +32,7 @@ If login fails (invalid password or username), you'll be redirected to:
 
 If it succeeds, you'll be redirected to: `https://<wilmaserver>/?checkcookie`.
 
-**You'll get cookie `Wilma2SID`, your session. Save this cookie for future requests.**
+**You'll get a cookie `Wilma2SID`, your session token. Save this cookie for future requests.**
 
 ## Example of an error response
 
